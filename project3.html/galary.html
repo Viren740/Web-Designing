@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Incredible India - Rajkot Gallery</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background:
+        linear-gradient(rgba(255, 255, 255, 0.413),
+          rgba(255, 255, 255, 0.555)),
+        url("./images/17973908.jpg") no-repeat center center fixed;
+      background-size: cover;
+      color: #222;
+    }
+    .navbar {
+      background-color: #020024;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .navbar-brand {
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #ff4d4d;
+    }
+
+    .gallery-card {
+      border: none;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      height: 100%;
+      background: rgba(255, 255, 255, 0);
+      backdrop-filter: blur(20px);
+
+    }
+
+    .gallery-card:hover {
+      background: #02002441;
+            backdrop-filter: blur(20px);
+
+
+    }
+
+    .img-container {
+      overflow: hidden;
+      height: 220px;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+
+    .gallery-card:hover img {
+      transform: scale(1.1);
+    }
+
+    footer {
+      background-color: #020024;
+      color: white;
+      padding: 2rem 0;
+      margin-top: 4rem;
+      font-size: x-large;
+    }
+
+    .contact-link {
+      color: #ff4d4d;
+      text-decoration: none;
+    }
+
+    .fw-bold {
+      color: #0d145a;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="height: 100px; font-size: x-large">
+    <div class="container">
+      <a class="navbar-brand" href="#">INCREDIBLE INDIA</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="home2.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="place2.html">Places</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active text-danger" href="galary.html">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="travel.html">Travel Info</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="content.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold mb-3">Rajkot Photo Gallery</h2>
+      <p class="text-muted mx-auto" style="max-width: 800px">
+        Rajkot is the fourth-largest city in Gujarat, India, a major
+        industrial and cultural hub in the Saurashtra region known for its
+        manufacturing and vibrant festivals like the International Kite
+        Festival.
+      </p>
+    </div> 
+
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="gallery-card">
+          <div class="img-container">
+            <img src="./images/city view.jpg" alt="City view of Rajkot" />
+          </div>
+          <div class="p-3">
+            <h5 class="fw-bold">City View of Rajkot</h5>
+            <p class="small text-muted mb-0">
+              The heart of Saurashtra's industrial growth.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="gallery-card">
+          <div class="img-container">
+            <img
+              src="./images/ini-design-studio-atal-sarovar-at-rajkot-smart-city--india-masterplans-archello.1745831755.4986.webp"
+              alt="Atal Sarovar" />
+          </div>
+          <div class="p-3">
+            <h5 class="fw-bold">Atal Sarovar</h5>
+            <p class="small text-muted mb-0">
+              A scenic lake perfect for recreational activities and evening
+              views.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="gallery-card">
+          <div class="img-container">
+            <img
+              src="./images/stock-photo--black-and-white-photo-of-vintage-old-stone-building-of-sangramji-high-school-replica-of-2487031003.jpg"
+              alt="Rajkot Museum" />
+          </div>
+          <div class="p-3">
+            <h5 class="fw-bold">Rajkot Museum</h5>
+            <p class="small text-muted mb-0">
+              Discover the life and legacy of Mahatma Gandhi.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="gallery-card">
+          <div class="img-container">
+            <img src="./images/melo.jpg" alt="Local Mela" />
+          </div>
+          <div class="p-3">
+            <h5 class="fw-bold">Local Mela</h5>
+            <p class="small text-muted mb-0">
+              Experience the vibrant traditions, music, and food of Gujarat.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="gallery-card">
+          <div class="img-container">
+            <img src="./images/jalebi.jpg" alt="Gathiya and Jalebi" />
+          </div>
+          <div class="p-3">
+            <h5 class="fw-bold">Gathiya & Jalebi</h5>
+            <p class="small text-muted mb-0">
+              The world-famous authentic taste of Rajkot's snacks.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+        <div class="gallery-card">
+          <div class="img-container">
+            <img src="./images/iscon.webp" alt="Iskcon Temple" />
+          </div>
+          <div class="p-3">
+            <h5 class="fw-bold">Iskcon Temple</h5>
+            <p class="small text-muted mb-0">
+              A spiritual landmark with stunning architecture.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="text-center">
+    <div class="container">
+      <p class="mb-1">
+        Designed by <strong style="color: #ff4d4d">Viren Chauhan</strong>
+      </p>
+      <p class="fs-5 mb-0">+91 12345 67891</p>
+      <br /><br />
+      <div style="display: flex; gap: 30px; justify-content: center">
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-linkedin"></i>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

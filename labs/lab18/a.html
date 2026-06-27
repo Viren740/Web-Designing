@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      a:link {
+        color: blue;
+      }
+      body{
+        background-color: antiquewhite;
+      }
+
+      a:visited {
+        color: aqua;
+      }
+       a:hover{
+    color: red;
+    text-decoration: none;
+   } 
+      p::first-letter {
+        color: rgb(226, 43, 43);
+        font-size: 60px;
+      }
+      p::first-line {
+        color: rgb(6, 6, 5);
+      }
+      p::selection {
+        color: yellow;
+        background-color: royalblue;
+      }
+      .box {
+        font-size: xx-large;
+
+        border: 2px solid black;
+        margin: 20px;
+        padding: 60px;
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+      }
+      .box:hover {
+        background-color: rgba(255, 0, 221, 0.454);
+      }
+      .links a:hover {
+        background-color: red;
+      }
+      input:focus {
+        background-color: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <a href="./a.html">gogglee</a>
+    <a href="#">demooo</a>
+    <p>
+      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sequi, ipsum?
+      Delectus voluptas laborum voluptates, provident dicta dolore expedita ea
+      magni quisquam eveniet recusandae itaque maiores ducimus quibusdam! Illo,
+      culpa eaque.
+    </p>
+    <div class="box">
+      <p>this my box</p>
+    </div>
+    <div class="links">
+      <a href="./a.html">q</a>
+      <a href="#">a</a>
+      <a href="#">a</a>
+    </div>
+    <div class="get">
+      <p>
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Consequatur
+        soluta explicabo placeat provident esse! Earum id, itaque voluptates
+        libero sit magnam adipisci, repellendus numquam, rem illum mollitia.
+        Animi, quibusdam corrupti!
+      </p>
+      <input type="text" />
+    </div>
+  </body>
+</html>
